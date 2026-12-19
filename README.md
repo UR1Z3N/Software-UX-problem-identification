@@ -86,6 +86,7 @@ With Laragon's document root, the local URL is `http://localhost/UI%20Fix%20for%
 - [Worksheet 12 - wireframe and prototype](docs/worksheet-12-wireframe-prototype.md)
 - [Worksheet 13 - usability test protocol](docs/worksheet-13-usability-test.md)
 - [Worksheet 14 - case study draft](docs/worksheet-14-case-study.md)
+- [Worksheet 13 submission links](docs/worksheet-13-submission-links.md)
 - [UX testing package/status](testing/README.md)
 - [PRD + UX Skill documentation](ux-skill/README.md)
 - Screenshots: [`evidence/`](evidence/)
